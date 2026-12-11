@@ -2,7 +2,7 @@
 
 Automated regression suite for a self-directed QA portfolio project. The manual testing (43 test cases across 9 functional suites, executed against [automationexercise.com](https://automationexercise.com)) is documented in full on the project's case-study page:
 
-**📄 Full case study: [damilareakanni.framer.website/projects/automation-exercise---qa](https://damilareakanni.framer.website/projects/automation-exercise---qa)**
+**📄 Full case study:(https://damilareakanni.is-a.dev/projects/automation-exercise---qa)**
 
 This repository automates 15 of those 43 cases, selected for business risk and core-requirement coverage, using Playwright (Python), pytest, and the Page Object Model.
 
